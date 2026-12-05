@@ -1,6 +1,6 @@
 # Aviram Carbonell S.L.
 
-> Carnisseria a Avinguda d'Eduard Toldrà, 34, Vilanova i la Geltrú. Aviram Carbonell S.L., amb atenció directa i telèfon de contacte.
+> Carnisseria a Avinguda d'Eduard Toldrà, 34, , Vilanova i la Geltrú. Aviram Carbonell S.L., amb atenció directa i telèfon de contacte.
 
 Carnisseria · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://aviramcarbonellsl.vilanovailageltru.info/) — default
-- [Español](https://aviramcarbonellsl.vilanovailageltru.info/es/)
-- [English](https://aviramcarbonellsl.vilanovailageltru.info/en/)
+- [Català](https://aviram-carbonell-s-l.vilanovailageltru.info/) — default
+- [Español](https://aviram-carbonell-s-l.vilanovailageltru.info/es/)
+- [English](https://aviram-carbonell-s-l.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://aviramcarbonellsl.vilanovailageltru.info
-- Sitemap: https://aviramcarbonellsl.vilanovailageltru.info/sitemap.xml
+- Home: https://aviram-carbonell-s-l.vilanovailageltru.info
+- Sitemap: https://aviram-carbonell-s-l.vilanovailageltru.info/sitemap.xml
